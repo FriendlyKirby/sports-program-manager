@@ -91,7 +91,9 @@ Without any env vars the app still builds and starts; it shows a setup page unti
    1. `supabase/migrations/20261216000000_init_schema.sql`
    2. `supabase/migrations/20261216000100_row_level_security.sql`
    3. `supabase/seed.sql` (optional demo data)
-3. **Project Settings → API Keys**: copy the Project URL and the publishable key into `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. Copy the secret key into `SUPABASE_SECRET_KEY` (only needed for the Stripe webhook).
+
+   Shortcut: create your login first (step 4), then run `supabase/setup-all.sql` once. It contains all three files and also makes every existing login a staff member (step 5).
+3. **Project Settings → API Keys**: copy the Project URL (the base URL, `https://<project-ref>.supabase.co`, without `/rest/v1/`) and the publishable key into `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. Copy the secret key into `SUPABASE_SECRET_KEY` (only needed for the Stripe webhook).
 4. **Authentication → Users → Add user**: create a staff login (email + password, tick "Auto confirm").
 5. Give that user staff access (signing up alone grants nothing) by running this in the SQL editor:
 
