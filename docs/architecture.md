@@ -95,6 +95,8 @@ erDiagram
   }
 ```
 
+How to read the lines (crow's foot notation): `||` means exactly one, `o{` means zero or more. For example, one guardian has zero or more players. The circle-and-fork end can look like a small stick figure.
+
 Supporting tables:
 
 | Table | Purpose |
