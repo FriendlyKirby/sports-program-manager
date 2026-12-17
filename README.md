@@ -142,6 +142,7 @@ Without a key, emails are written to the `email_outbox` table and the server con
 
 1. Create a free Resend account and an API key; set `RESEND_API_KEY`.
 2. Set `EMAIL_REDIRECT_TO` to your own address. The seed data uses fictional `example.com` addresses, and Resend's test sender (`onboarding@resend.dev`) can only deliver to your own inbox anyway.
+3. Optional: set `EMAIL_FROM` to send from your own verified domain. It defaults to `Courtside <onboarding@resend.dev>`.
 
 ### 5. Google Calendar (optional)
 
